@@ -1,0 +1,20 @@
+# ROS 2 colcon build artifacts
+build/
+install/
+log/
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS temporary files
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Optional: Auskommentieren, falls große Rosbags NICHT im Repo gespeichert werden sollen
+# bag_*/
